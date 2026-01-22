@@ -1,6 +1,7 @@
 .DS_Store
 
 
+.env.**
 .env 
 .env.local
 
@@ -8,3 +9,5 @@ node_modules
 dist
 build
 out
+
+.turbo

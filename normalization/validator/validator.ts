@@ -26,7 +26,7 @@ export class RuleValidator {
     return diff > 3600000; // more than 1 hour difference
   }
 
-  private hasResolutionMismatch(m1: any, m2: any): boolean {
+  private hasResolutionMismatch(_m1: any, _m2: any): boolean {
     // stub: would do deeper analysis of resolution criteria
     return false;
   }
