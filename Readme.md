@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="AllSight.gif" alt="AllSight Demo" width="600" height="400"/>
+  <img src="AllSight.png" alt="AllSight Demo" width="600" height="400"/>
   <h1 align="center">
     AllSight
   </h1>
