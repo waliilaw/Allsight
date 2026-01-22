@@ -79,7 +79,7 @@ Respond with a JSON array of potential matches with similarity scores (0-1).`;
       }
       
       return [];
-    } catch (error) {
+    } catch (error : Error) {
       console.error('Failed to parse match response:', error);
       return [];
     }

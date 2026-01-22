@@ -1,0 +1,14 @@
+
+> @allsight/normalization@0.1.0 build
+> tsc
+
+matcher/matcher.ts(88,11): error TS6133: 'computeSimilarity' is declared but its value is never read.
+validator/validator.ts(29,33): error TS6133: 'm1' is declared but its value is never read.
+validator/validator.ts(29,42): error TS6133: 'm2' is declared but its value is never read.
+npm error Lifecycle script `build` failed with error:
+npm error code 2
+npm error path /Users/wali/Downloads/Allsight/normalization
+npm error workspace @allsight/normalization@0.1.0
+npm error location /Users/wali/Downloads/Allsight/normalization
+npm error command failed
+npm error command sh -c tsc
