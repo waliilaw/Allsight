@@ -39,18 +39,18 @@ Prices, deadlines, resolution sources, and settlement logic vary across platform
 
 ### What AllSight Does
 
-✅ **Ingests** live and batch market data from multiple platforms  
-✅ **Normalizes** schemas, timing, and resolution criteria  
-✅ **Maps** equivalent markets with AI-assisted verification  
-✅ **Compares** implied probabilities across venues  
-✅ **Flags** arbitrage opportunities, rule conflicts, and execution risk  
-✅ **Exposes** read-only insights via REST API, WebSocket, and dashboard  
+**Ingests** live and batch market data from multiple platforms  
+**Normalizes** schemas, timing, and resolution criteria  
+**Maps** equivalent markets with AI-assisted verification  
+**Compares** implied probabilities across venues  
+**Flags** arbitrage opportunities, rule conflicts, and execution risk  
+**Exposes** read-only insights via REST API, WebSocket, and dashboard  
 
 ### What AllSight Is Not
 
-❌ Not a betting platform  
-❌ Not custodial  
-❌ Not automation-first  
+Not a betting platform  
+Not custodial  
+Not automation-first  
 
 ---
 
@@ -69,10 +69,10 @@ Traditional approaches require custom integrations for each platform, manual rec
 
 ## Design Philosophy
 
-🎯 **Analytics Before Execution** — Understand the landscape before taking action  
-🔒 **Correctness Over Speed** — Precision matters in financial markets  
-🤝 **Human-in-the-Loop** — AI assists, humans verify ambiguity  
-🏗️ **Infrastructure, Not Hype** — Production-grade systems, not experiments  
+**Analytics Before Execution** — Understand the landscape before taking action  
+**Correctness Over Speed** — Precision matters in financial markets  
+**Human-in-the-Loop** — AI assists, humans verify ambiguity  
+**Infrastructure, Not Hype** — Production-grade systems, not experiments  
 
 ---
 
@@ -145,7 +145,7 @@ allsight/
 
 ## Features
 
-### 🤖 AI-Powered Market Matching
+### AI-Powered Market Matching
 
 AllSight uses **Claude 3.5 Haiku** to semantically match equivalent markets across platforms, even when worded differently. This enables:
 
@@ -156,21 +156,21 @@ AllSight uses **Claude 3.5 Haiku** to semantically match equivalent markets acro
 
 [Learn more about AI features →](./CLAUDE_SETUP.md)
 
-### 📊 Real-Time Data Aggregation
+### Real-Time Data Aggregation
 
 - WebSocket connections to supported platforms
 - REST API polling for others
 - Kafka-based event streaming
 - Redis caching for sub-second latency
 
-### 🔍 Arbitrage Detection
+### Arbitrage Detection
 
 - Cross-platform price comparison
 - Implied probability calculation
 - Edge detection with confidence scores
 - Risk-adjusted opportunity ranking
 
-### 📈 Analytics Dashboard
+### Analytics Dashboard
 
 - Market comparison views
 - Live arbitrage feed
@@ -221,12 +221,12 @@ For Claude AI integration, see [CLAUDE_SETUP.md](./CLAUDE_SETUP.md).
 
 | Platform | Type | WebSocket | REST API | Status |
 |----------|------|-----------|----------|--------|
-| **Polymarket** | Web3 | ✅ | ✅ | Active |
-| **Kalshi** | Web2 | ❌ | ✅ | Active |
-| **Betfair** | Web2 | ✅ | ✅ | Active |
-| **Manifold** | Web2 | ✅ | ✅ | Planned |
-| **PredictIt** | Web2 | ❌ | ✅ | Planned |
-| **Drift** | Web3 | ✅ | ✅ | Planned |
+| **Polymarket** | Web3 | Yes | Yes | Active |
+| **Kalshi** | Web2 | No | Yes | Active |
+| **Betfair** | Web2 | Yes | Yes | Active |
+| **Manifold** | Web2 | Yes | Yes | Planned |
+| **PredictIt** | Web2 | No | Yes | Planned |
+| **Drift** | Web3 | Yes | Yes | Planned |
 
 ---
 
@@ -293,5 +293,5 @@ Built with:
 </p>
 
 <p align="center">
-  Made with ❤️ for the prediction markets community
+  Made with love for the prediction markets community
 </p>
